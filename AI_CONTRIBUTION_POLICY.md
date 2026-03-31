@@ -1,4 +1,4 @@
-# AI Contribution Policy
+<!-- # AI Contribution Policy
 
 ## Purpose
 
@@ -131,4 +131,4 @@ the same criteria:
 - Security implications (especially for dependency handling and checksum
   validation)
 - Long-term maintainability
-- Clarity and correctness of the implementation
+- Clarity and correctness of the implementation -->

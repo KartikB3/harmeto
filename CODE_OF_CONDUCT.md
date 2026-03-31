@@ -1,4 +1,4 @@
-# Hermeto Code of Conduct
+<!-- # Hermeto Code of Conduct
 
 By contributing to Hermeto in any form (via submitting a pull request,
 creating an issue, discussion or participating in any conversation in
@@ -25,4 +25,4 @@ of code of conduct breach arise.
 
 [contribution guidelines]: https://github.com/hermetoproject/hermeto/blob/main/CONTRIBUTING.md
 [contributor covenant]: https://www.contributor-covenant.org/version/2/0/code_of_conduct/
-[AI contribution policy]: https://github.com/hermetoproject/hermeto/blob/main/AI_CONTRIBUTION_POLICY.md
+[AI contribution policy]: https://github.com/hermetoproject/hermeto/blob/main/AI_CONTRIBUTION_POLICY.md -->
